@@ -14,16 +14,16 @@
         "skill": -0.616
       },
       {
-        "mean_error": 4.182,
+        "mean_error": 4.198,
         "metric_key": "system.disk_percent",
-        "scored": 44229,
-        "skill": -0.124
+        "scored": 44517,
+        "skill": -0.128
       },
       {
-        "mean_error": 1.143,
+        "mean_error": 1.142,
         "metric_key": "system.temperature",
-        "scored": 44228,
-        "skill": -0.004
+        "scored": 44516,
+        "skill": -0.005
       },
       {
         "mean_error": 3.236,
@@ -38,13 +38,13 @@
     "active_beliefs": 9,
     "active_rules": 0,
     "active_states": 1,
-    "events": 1891626,
+    "events": 1898282,
     "experiences": 14,
-    "governance_decisions": 61,
+    "governance_decisions": 62,
     "inquiries": 36175,
-    "proposals": 50
+    "proposals": 51
   },
-  "generated_at": "2026-11-29T02:39:37.852Z",
+  "generated_at": "2026-11-30T02:39:36.936Z",
   "issues": [],
   "ok": true,
   "privacy": {
@@ -59,10 +59,10 @@
   "sealing": {
     "active": true,
     "algo": "sha256-chain-v1",
-    "head": "f8795233ee018e97591149d9551044784d9abcda178e71c5ab286b3269a03a8d",
-    "head_created_at": "2026-11-29T02:35:19.583Z",
-    "head_event_id": 1891626,
-    "head_event_type": "forecast_made"
+    "head": "25c9431847d07b2c05519bf82da99d6f38719488af9a5c3993be27056bd0156d",
+    "head_created_at": "2026-11-30T02:37:04.395Z",
+    "head_event_id": 1898282,
+    "head_event_type": "belief_confirmed"
   },
   "seed_commit": "245c21774854f0530a94414f4d8b0f35b62b1c0b"
 }
