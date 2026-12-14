@@ -1,13 +1,13 @@
 # GENUS · RonGen
 
-**healthy ✓** · seed `245c21774854f0530a94414f4d8b0f35b62b1c0b` · generated `2026-12-13T02:39:45.181Z`
+**healthy ✓** · seed `245c21774854f0530a94414f4d8b0f35b62b1c0b` · generated `2026-12-14T02:39:44.684Z`
 
 > Auto-generated public status — aggregate health only, no values, paths, or event detail.
 
 ## Health
 
-- events **1984354** · beliefs **9** · experiences **14** · proposals 51 · rules 0 · governance 62
-- sealing head `b651c4c9d9057df2…` (event 1984354)
+- events **1990985** · beliefs **9** · experiences **14** · proposals 51 · rules 0 · governance 62
+- sealing head `9dc598ae6ad1441c…` (event 1990987)
 
 ## Self-knowledge
 
@@ -18,9 +18,9 @@
 | metric | scored | mean error | skill |
 | --- | ---: | ---: | ---: |
 | `repo.commits_per_day` | 129 | 8.261 | -0.62 |
-| `system.disk_percent` | 48261 | 4.377 | -0.18 |
-| `system.temperature` | 48260 | 1.128 | -0.01 |
-| `weather.temp_outside` | 1774 | 3.278 | +0.24 |
+| `system.disk_percent` | 48549 | 4.389 | -0.18 |
+| `system.temperature` | 48548 | 1.127 | -0.01 |
+| `weather.temp_outside` | 1776 | 3.288 | +0.24 |
 
 _skill = how much better than naive (guessing the mean): >0 learned real structure · ~0 the signal is too flat to learn · <0 worse than naive._
 
@@ -28,13 +28,13 @@ _skill = how much better than naive (guessing the mean): >0 learned real structu
 
 | day | events | beliefs | calib. | temp. err |
 | --- | ---: | ---: | ---: | ---: |
-| 2026-12-07 | 1944633 | 9 | 0.5 | 1.134 |
 | 2026-12-08 | 1951261 | 9 | 0.5 | 1.132 |
 | 2026-12-09 | 1957867 | 9 | 0.5 | 1.131 |
 | 2026-12-10 | 1964494 | 9 | 0.5 | 1.132 |
 | 2026-12-11 | 1971105 | 9 | 0.5 | 1.13 |
 | 2026-12-12 | 1977733 | 9 | 0.5 | 1.129 |
 | 2026-12-13 | 1984354 | 9 | 0.5 | 1.128 |
+| 2026-12-14 | 1990985 | 9 | 0.5 | 1.127 |
 
 ## Verify it has not been tampered with
 
